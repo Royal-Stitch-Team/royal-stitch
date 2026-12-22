@@ -1,0 +1,112 @@
+@import url("https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500;600;700&family=Jost:wght@300;400;500;600;700&display=swap");
+
+/* Custom properties */
+:root {
+  --color-primary: #103324;
+  --color-background: #e6e2da;
+  --color-text: #101111;
+  --color-accent: #d3bf9c;
+  --color-secondary: #591c20;
+  --color-white: #ffffff;
+
+  --font-heading: "Cormorant Garamond", serif;
+  --font-body: "Jost", sans-serif;
+
+  /* Sizes */
+  --text-small: 0.875rem;
+  --text-base: 1rem;
+  --text-large: 1.25rem;
+
+  --heading-small: 1.5rem;
+  --heading-medium: 2rem;
+  --heading-large: 3rem;
+
+  /* Heights */
+  --line-normal: 1.5;
+  --line-relaxed: 1.7;
+
+  /* Spacing */
+  --space-small: 0.5rem;
+  --space-medium: 1rem;
+  --space-large: 2rem;
+  --space-xl: 3rem;
+
+  /* Layout */
+  --container-width: 1200px;
+}
+
+/* Global reset */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  background-color: var(--color-background);
+  color: var(--color-text);
+  font-family: var(--font-body);
+  font-size: var(--text-base);
+  line-height: var(--line-relaxed);
+}
+
+h1,
+h2,
+h3,
+h4,
+h5,
+h6 {
+  font-family: var(--font-heading);
+  color: var(--color-primary);
+  line-height: var(--line-normal);
+}
+
+h1 {
+  font-size: var(--heading-large);
+}
+
+h2 {
+  font-size: var(--heading-medium);
+}
+
+h3 {
+  font-size: var(--heading-small);
+}
+
+p {
+  margin-bottom: var(--space-medium);
+}
+
+a {
+  color: var(--color-primary);
+  text-decoration: none;
+}
+
+a:hover {
+  color: var(--color-secondary);
+}
+
+img {
+  max-width: 100%;
+  height: auto;
+  display: block;
+}
+
+/* Responsiveness */
+@media (max-width: 768px) {
+  :root {
+    --heading-large: 2.5rem;
+    --heading-medium: 1.75rem;
+  }
+}
+
+@media (max-width: 480px) {
+  :root {
+    --heading-large: 2rem;
+    --heading-medium: 1.5rem;
+  }
+
+  body {
+    font-size: var(--text-small);
+  }
+}
